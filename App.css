@@ -1,0 +1,120 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: #111;
+  color: white;
+}
+
+.navbar a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+}
+
+.page {
+  padding: 20px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  padding: 20px;
+  background: #222;
+  color: white;
+  border-radius: 10px;
+}
+
+.progress {
+  height: 10px;
+  background: #444;
+  margin-top: 20px;
+}
+
+.progress div {
+  height: 100%;
+  background: lime;
+}
+.task-section {
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+}
+
+.task-input {
+  margin-bottom: 10px;
+}
+
+.task-input input {
+  padding: 8px;
+  margin-right: 10px;
+}
+
+.task-list li {
+  margin: 10px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+.stats {
+  margin-top: 20px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 10px;
+  min-width: 120px;
+}
+
+.progress {
+  height: 10px;
+  background: #444;
+  margin-top: 15px;
+  border-radius: 5px;
+}
+
+.progress-bar {
+  height: 100%;
+  background: limegreen;
+  border-radius: 5px;
+}
+.badge-section {
+  margin-top: 20px;
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.badge-list {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.badge {
+  background: gold;
+  color: black;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: bold;
+}
